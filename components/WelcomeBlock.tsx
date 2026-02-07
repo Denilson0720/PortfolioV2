@@ -8,7 +8,7 @@ const WelcomeBlock = () => {
     <div
       className="h-screen relative bg-cover bg-center bg-no-repeat grid grid-cols-10 grid-rows-10"
       style={{
-        backgroundImage: `${theme === 'dark' ? 'url(/interim_background.JPG)' : 'url(/interim_light_background2.JPG)'}`,
+        backgroundImage: `${theme === 'dark' ? 'url(/interim_light_background2.JPG)' : 'url(/interim_light_background2.JPG)'}`,
       }}
     >
       {/* Optional overlay for better text readability */}
